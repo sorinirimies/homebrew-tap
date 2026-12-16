@@ -8,23 +8,23 @@ class Nuance < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.3/nuance-aarch64-apple-darwin.tar.gz"
-      sha256 "f619117faebb171b84680dbace70b0a00e85dad1f54631be24eefa38c1eeb901"
+      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.4/nuance-aarch64-apple-darwin.tar.gz"
+      sha256 "b5ac2a9c51e19cbcd1a6cf0af7ce243232b3537a4b912c8c5bc98a1db1e77a98"
     end
     on_intel do
-      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.3/nuance-x86_64-apple-darwin.tar.gz"
-      sha256 "27d2402c7bab70a7f4fb3092e999e5fc3bf3326e3c1376d98468b216bb4cdccb"
+      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.4/nuance-x86_64-apple-darwin.tar.gz"
+      sha256 "89432f3cbeed7ea770804c49acd4990a830f49f21c959608b505c950e7df6d63"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.3/nuance-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b32c65140e6077d4628fea4308f90023258471f52d1088e5903571731062669c"
+      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.4/nuance-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b4d7433fb8e75b3a285f88cd0a708c079633fe10e4b9f4080b516e8d23926b7b"
     end
     on_intel do
-      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.3/nuance-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "512e788e49afb1fa7baa191f971bb6fd212698c437319b35bd92741f2e32136c"
+      url "https://github.com/sorinirimies/nuance/releases/download/v0.11.4/nuance-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "08987a4bd7fdda2cbacdb10bf600865f999ab3b5a8bef4569f878718d58d2ea7"
     end
   end
 
