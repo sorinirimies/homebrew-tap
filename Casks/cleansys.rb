@@ -1,7 +1,7 @@
 # Rendered by scripts/ci/stores.nu and pushed to sorinirimies/homebrew-tap.
 cask "cleansys" do
-  version "0.27.2"
-  sha256 "2bc6c573c3f8f0fda6f3492d023832ab3a4f8f7c276233fced7ddcc1ca259e92"
+  version "0.27.4"
+  sha256 "5229273f435ed4d94bc58e95c61ab288f51147e94b59ebc43c6cc31e2ae0593a"
 
   url "https://github.com/sorinirimies/cleansys/releases/download/v#{version}/cleansys-#{version}-macos.dmg"
   name "CleanSys"
