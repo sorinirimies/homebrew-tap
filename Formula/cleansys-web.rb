@@ -2,28 +2,28 @@
 class CleansysWeb < Formula
   desc "Local web UI for system cleanup"
   homepage "https://github.com/sorinirimies/cleansys"
-  version "0.27.4"
+  version "0.27.5"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.4/cleansys-web-aarch64-apple-darwin.tar.gz"
-      sha256 "e7c5eaa7af9d5da449a170a4105a0d60a14d7957aec1c2de35fc78f69df7d661"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-web-aarch64-apple-darwin.tar.gz"
+      sha256 "912b610ff98b24e51b6a3d97818823e7f2e3505bc23706de4ae503c5d74b27d8"
     end
     on_intel do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.4/cleansys-web-x86_64-apple-darwin.tar.gz"
-      sha256 "0a9a2f2351ba78c930b53da05685a6f9ebeb461715a89b5de153b4963e2b37af"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-web-x86_64-apple-darwin.tar.gz"
+      sha256 "e255f8ceb3018c87e694ab2c1eeb155c38ff56a98b6ba440f55474ca3b9735a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.4/cleansys-web-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a11a34d71cc6395448b048a99d569ecd563eab958c1c03e4db3e61dca93f30b"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-web-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7858673369f22fdf5bc5f523307fd3d2997478c2559171712c00d6ff65fedc47"
     end
     on_intel do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.4/cleansys-web-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "be252baee47205d10253ff5721d20c30a377ca6588e0acd95f4f93ab33241acf"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-web-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8bf33acf99d53e590f5c640f40e96da190ff408ccf7422ef7df423963db48f08"
     end
   end
 
