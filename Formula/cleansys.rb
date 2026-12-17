@@ -2,28 +2,28 @@
 class Cleansys < Formula
   desc "Terminal UI and CLI system cleaner"
   homepage "https://github.com/sorinirimies/cleansys"
-  version "0.27.5"
+  version "0.27.6"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-aarch64-apple-darwin.tar.gz"
-      sha256 "c01b26e3f06d2b05ab72e2679ea57b7c8cfab6e8214ae1f115d6be95f990ae55"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.6/cleansys-aarch64-apple-darwin.tar.gz"
+      sha256 "d73a9c11c0320adc34c7e55ad3df999459992460e380a23c86afb3c70be72111"
     end
     on_intel do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-x86_64-apple-darwin.tar.gz"
-      sha256 "0ce202ec3bf22a6d01b59025ea48d5d1ec9f6aebec459c2970ff1c22939d0e7b"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.6/cleansys-x86_64-apple-darwin.tar.gz"
+      sha256 "fe2713b87d8c9befd2cbd508310281ad914f89c7451d6cc91767037a88788a74"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c8625ceaec5abf876cd11689d3aaa66c3017f9169cb9d826f6ee98500cba83be"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.6/cleansys-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e94bc44790c1aed73c773329787570c5a04934f87281aa683723a96c9e498f59"
     end
     on_intel do
-      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.5/cleansys-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b836dfdc10df23229fe7d0e66924ca6e3b73fa9b5705b18fdd1173cdae46d3ff"
+      url "https://github.com/sorinirimies/cleansys/releases/download/v0.27.6/cleansys-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a6102ee271c808f25e48d40e364b7c772066e445063db6a1f639395a5a82c3f"
     end
   end
 
